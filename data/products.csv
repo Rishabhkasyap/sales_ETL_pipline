@@ -1,0 +1,11 @@
+product_id,product_name,category,price
+101,Laptop,Electronics,55000
+102,Smartphone,Electronics,25000
+103,Headphones,Accessories,2000
+104,Office Chair,Furniture,7000
+105,Water Bottle,Home,500
+106,Backpack,Accessories,1500
+107,Smartwatch,Electronics,12000
+108,Desk Lamp,Furniture,1200
+109,Book - Python Basics,Books,800
+110,Wireless Mouse,Accessories,900

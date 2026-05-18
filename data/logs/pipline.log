@@ -1,0 +1,63 @@
+2026-05-18 23:32:31,387 - INFO - ETL pipeline started.
+2026-05-18 23:32:31,388 - INFO - Starting data extraction.
+2026-05-18 23:32:31,412 - INFO - Data extraction completed successfully.
+2026-05-18 23:32:31,412 - INFO - Starting data transformation.
+2026-05-18 23:32:31,454 - INFO - Data transformation completed successfully.10
+2026-05-18 23:32:31,454 - INFO - Starting data loading into the database.
+2026-05-18 23:32:33,591 - INFO - Data loading completed successfully.
+2026-05-18 23:32:33,592 - INFO - ETL pipeline completed successfully.
+2026-05-19 00:36:24,692 - INFO - ETL pipeline started.
+2026-05-19 00:36:24,692 - INFO - Starting data extraction.
+2026-05-19 00:36:24,714 - INFO - Data extraction completed successfully.
+2026-05-19 00:36:24,715 - INFO - Starting data transformation.
+2026-05-19 00:36:24,751 - ERROR - Error during data transformation: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+2026-05-19 00:36:24,751 - INFO - Starting data loading into the database.
+2026-05-19 00:36:24,941 - ERROR - Error during data loading: 'NoneType' object has no attribute 'to_sql'
+2026-05-19 00:36:24,941 - INFO - ETL pipeline completed successfully.
+2026-05-19 00:36:40,568 - INFO - ETL pipeline started.
+2026-05-19 00:36:40,568 - INFO - Starting data extraction.
+2026-05-19 00:36:40,577 - INFO - Data extraction completed successfully.
+2026-05-19 00:36:40,577 - INFO - Starting data transformation.
+2026-05-19 00:36:40,586 - ERROR - Error during data transformation: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+2026-05-19 00:36:40,586 - INFO - Starting data loading into the database.
+2026-05-19 00:36:40,676 - ERROR - Error during data loading: 'NoneType' object has no attribute 'to_sql'
+2026-05-19 00:36:40,676 - INFO - ETL pipeline completed successfully.
+2026-05-19 00:39:16,974 - INFO - ETL pipeline started.
+2026-05-19 00:39:16,975 - INFO - Starting data extraction.
+2026-05-19 00:39:16,980 - INFO - Data extraction completed successfully.
+2026-05-19 00:39:16,980 - INFO - Starting data transformation.
+2026-05-19 00:39:16,994 - ERROR - Error during data transformation: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+2026-05-19 00:39:16,994 - INFO - Starting data loading into the database.
+2026-05-19 00:39:17,100 - ERROR - Error during data loading: 'NoneType' object has no attribute 'to_sql'
+2026-05-19 00:39:17,100 - INFO - ETL pipeline completed successfully.
+2026-05-19 00:41:52,850 - INFO - ETL pipeline started.
+2026-05-19 00:41:52,851 - INFO - Starting data extraction.
+2026-05-19 00:41:52,855 - INFO - Data extraction completed successfully.
+2026-05-19 00:41:52,856 - INFO - Starting data transformation.
+2026-05-19 00:41:52,856 - INFO - Validating raw input: customers
+2026-05-19 00:41:52,856 - ERROR - Error during data transformation: name 'validate_nulls' is not defined
+2026-05-19 00:41:52,856 - ERROR - ETL pipeline failed: name 'validate_nulls' is not defined
+2026-05-19 00:43:54,158 - INFO - ETL pipeline started.
+2026-05-19 00:43:54,158 - INFO - Starting data extraction.
+2026-05-19 00:43:54,163 - INFO - Data extraction completed successfully.
+2026-05-19 00:43:54,163 - INFO - Starting data transformation.
+2026-05-19 00:43:54,163 - INFO - Validating raw input: customers
+2026-05-19 00:43:54,165 - INFO - No null values found in the data.
+2026-05-19 00:43:54,193 - INFO - No duplicate rows found in the data.
+2026-05-19 00:43:54,193 - INFO - Validating raw input: products
+2026-05-19 00:43:54,194 - INFO - No null values found in the data.
+2026-05-19 00:43:54,195 - INFO - No duplicate rows found in the data.
+2026-05-19 00:43:54,195 - INFO - Validating raw input: sales
+2026-05-19 00:43:54,195 - INFO - No null values found in the data.
+2026-05-19 00:43:54,197 - INFO - No duplicate rows found in the data.
+2026-05-19 00:43:54,197 - INFO - Sales rows before merge: 10
+2026-05-19 00:43:54,204 - INFO - After customer merge: 10
+2026-05-19 00:43:54,208 - INFO - After product merge: 10
+2026-05-19 00:43:54,218 - INFO - No negative revenue values found in the data.
+2026-05-19 00:43:54,223 - INFO - No invalid sale_date values found in the data.
+2026-05-19 00:43:54,223 - INFO - Merged row count: 10
+2026-05-19 00:43:54,224 - INFO - All product_id values are valid.
+2026-05-19 00:43:54,224 - INFO - Data transformation completed. Rows: 10
+2026-05-19 00:43:54,224 - INFO - Starting data loading into the database.
+2026-05-19 00:43:59,880 - INFO - Data loading completed successfully.
+2026-05-19 00:43:59,881 - INFO - ETL pipeline completed successfully.
